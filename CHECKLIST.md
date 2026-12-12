@@ -46,8 +46,8 @@
 ## E. Vấn đề phát hiện khi test (cần làm tiếp)
 
 ### Context / memory trong phiên chat
-- [ ] **Không nhớ câu hỏi trước trong cùng 1 phiên** (chưa `quit`) — mỗi lượt hỏi độc lập
-- [ ] Thêm **conversation memory / chat history**: giữ `messages` (user + assistant) trong session, gửi lại context các lượt trước khi `generate`
+- [x] **Không nhớ câu hỏi trước trong cùng 1 phiên** (chưa `quit`) — mỗi lượt hỏi độc lập
+- [x] Thêm **conversation memory / chat history**: lưu `messages` vào PostgreSQL theo session, `load_recent` gửi lại N lượt trước khi `generate`
 
 ### Cơ chế auto-search cần kiểm tra lại
 - [ ] Hỏi thông tin ngoài lề / không truy cập được từ ảnh → **không tự gọi search** như kỳ vọng

@@ -8,6 +8,7 @@ dependencies = [
     "accelerate==0.30.0",
     "numpy<2",
     "pillow>=12.3.0",
+    "psycopg[binary]>=3.2",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
     "torch==2.3.0",

@@ -48,6 +48,9 @@
 ### Context / memory trong phiên chat
 - [x] **Không nhớ câu hỏi trước trong cùng 1 phiên** (chưa `quit`) — mỗi lượt hỏi độc lập
 - [x] Thêm **conversation memory / chat history**: lưu `messages` vào PostgreSQL theo session, `load_recent` gửi lại N lượt trước khi `generate`
+- [x] Đếm token bằng tokenizer của model; khi context đạt 80% ngân sách thì summarize và lưu `session_summaries`
+- [x] Retrieval: lưu embedding tin nhắn, tìm theo thứ tự câu hỏi và theo nghĩa khi hỏi lại nội dung cũ
+- [x] Hybrid search: xếp hạng BM25 theo từ khóa, xếp hạng vector, rồi gộp bằng RRF
 
 ### Cơ chế auto-search cần kiểm tra lại
 - [ ] Hỏi thông tin ngoài lề / không truy cập được từ ảnh → **không tự gọi search** như kỳ vọng

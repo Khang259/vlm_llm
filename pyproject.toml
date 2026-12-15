@@ -15,6 +15,7 @@ dependencies = [
     "torchvision==0.18.0",
     "transformers==4.45.0",
     "youdotcom>=3.7.0",
+    "pypdf>=5.0.0",
 ]
 
 [[tool.uv.index]]
